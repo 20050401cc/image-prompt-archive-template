@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+.env
+.venv/
+venv/
+prompts.jsonl
+prompts.md
+exports/
